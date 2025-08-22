@@ -1,0 +1,1 @@
+This is a simple implementation of a ranked retrieval system that uses TF-IDF vectors with cosine similarity to rank the documents based on its relevance to the query.
